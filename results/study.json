@@ -1,0 +1,63 @@
+{
+ "cases": 200000,
+ "accuracy": {
+  "sphere-sphere": {"apart": 76134, "overlapping": 123866, "worst_error_apart": 2.220e-16, "worst_error_overlapping": 2.220e-16, "gjk_mean": 1.0000, "gjk_max": 1, "needed_polytope": 0, "epa_mean": 0.0000, "epa_max": 0, "unreliable": 0},
+  "capsule-capsule": {"apart": 120704, "overlapping": 79296, "worst_error_apart": 6.661e-16, "worst_error_overlapping": 3.886e-16, "gjk_mean": 2.3823, "gjk_max": 4, "needed_polytope": 0, "epa_mean": 0.0000, "epa_max": 0, "unreliable": 0},
+  "sphere-box": {"apart": 47463, "overlapping": 152537, "worst_error_apart": 1.554e-15, "worst_error_overlapping": 1.832e-15, "gjk_mean": 2.6107, "gjk_max": 4, "needed_polytope": 31394, "epa_mean": 2.5359, "epa_max": 5, "unreliable": 0},
+  "box-box": {"apart": 58850, "overlapping": 141150, "worst_error_apart": 1.499e-15, "worst_error_overlapping": 1.776e-15, "gjk_mean": 3.6138, "gjk_max": 10, "needed_polytope": 141150, "epa_mean": 5.6826, "epa_max": 22, "unreliable": 0},
+  "sphere-cylinder": {"apart": 58003, "overlapping": 141997, "worst_error_apart": 1.665e-15, "worst_error_overlapping": 1.122e-09, "gjk_mean": 1.8649, "gjk_max": 5, "needed_polytope": 27161, "epa_mean": 24.2210, "epa_max": 170, "unreliable": 0},
+  "hull-hull": {"apart": 58854, "overlapping": 141146, "worst_error_apart": 1.610e-15, "worst_error_overlapping": 1.443e-15, "gjk_mean": 3.6127, "gjk_max": 10, "needed_polytope": 141146, "epa_mean": 5.6735, "epa_max": 20, "unreliable": 0}
+ },
+ "smooth": {
+  "sphere-sphere": {
+   "polytope tolerance 0.01": {"apart": 7647, "overlapping": 12353, "worst_error_apart": 3.331e-16, "worst_error_overlapping": 1.875e-02, "gjk_mean": 1.6177, "gjk_max": 2, "needed_polytope": 12353, "epa_mean": 23.3375, "epa_max": 152, "unreliable": 0},
+   "polytope tolerance 0.001": {"apart": 7647, "overlapping": 12353, "worst_error_apart": 3.331e-16, "worst_error_overlapping": 2.678e-03, "gjk_mean": 1.6177, "gjk_max": 2, "needed_polytope": 12353, "epa_mean": 35.9797, "epa_max": 256, "unreliable": 1},
+   "polytope tolerance 0.0001": {"apart": 7647, "overlapping": 12353, "worst_error_apart": 3.331e-16, "worst_error_overlapping": 2.678e-03, "gjk_mean": 1.6177, "gjk_max": 2, "needed_polytope": 12353, "epa_mean": 49.8405, "epa_max": 256, "unreliable": 3},
+   "polytope tolerance 1e-06": {"apart": 7647, "overlapping": 12353, "worst_error_apart": 3.331e-16, "worst_error_overlapping": 2.678e-03, "gjk_mean": 1.6177, "gjk_max": 2, "needed_polytope": 12353, "epa_mean": 76.8032, "epa_max": 256, "unreliable": 17}
+  },
+  "capsule-capsule": {
+   "polytope tolerance 0.01": {"apart": 11969, "overlapping": 8031, "worst_error_apart": 1.992e-09, "worst_error_overlapping": 3.088e-02, "gjk_mean": 14.3275, "gjk_max": 59, "needed_polytope": 8031, "epa_mean": 7.3404, "epa_max": 32, "unreliable": 0},
+   "polytope tolerance 0.001": {"apart": 11969, "overlapping": 8031, "worst_error_apart": 1.992e-09, "worst_error_overlapping": 3.435e-03, "gjk_mean": 14.3275, "gjk_max": 59, "needed_polytope": 8031, "epa_mean": 10.9818, "epa_max": 91, "unreliable": 0},
+   "polytope tolerance 0.0001": {"apart": 11969, "overlapping": 8031, "worst_error_apart": 1.992e-09, "worst_error_overlapping": 3.361e-04, "gjk_mean": 14.3275, "gjk_max": 59, "needed_polytope": 8031, "epa_mean": 14.2737, "epa_max": 158, "unreliable": 0},
+   "polytope tolerance 1e-06": {"apart": 11969, "overlapping": 8031, "worst_error_apart": 1.992e-09, "worst_error_overlapping": 1.212e-05, "gjk_mean": 14.3275, "gjk_max": 59, "needed_polytope": 8031, "epa_mean": 20.5362, "epa_max": 256, "unreliable": 1}
+  }
+ },
+ "warm": [
+  {"pair": "box-box", "step_deg": 0.1, "cold": 3.2981, "direction": 3.2078, "simplex": 1.0117, "largest_disagreement": 1.388e-13},
+  {"pair": "box-box", "step_deg": 1.0, "cold": 3.2982, "direction": 3.2404, "simplex": 1.0903, "largest_disagreement": 2.731e-14},
+  {"pair": "box-box", "step_deg": 5.0, "cold": 3.2965, "direction": 3.3259, "simplex": 1.4293, "largest_disagreement": 5.995e-15},
+  {"pair": "box-box", "step_deg": 20.0, "cold": 3.2466, "direction": 3.6358, "simplex": 2.5567, "largest_disagreement": 1.776e-15},
+  {"pair": "lump-lump", "step_deg": 0.1, "cold": 3.2499, "direction": 2.9997, "simplex": 1.0272, "largest_disagreement": 4.996e-14},
+  {"pair": "lump-lump", "step_deg": 1.0, "cold": 3.2641, "direction": 3.0764, "simplex": 1.2465, "largest_disagreement": 9.104e-15},
+  {"pair": "lump-lump", "step_deg": 5.0, "cold": 3.2625, "direction": 3.3905, "simplex": 2.1034, "largest_disagreement": 1.998e-15},
+  {"pair": "lump-lump", "step_deg": 20.0, "cold": 3.2645, "direction": 4.5861, "simplex": 3.7440, "largest_disagreement": 8.882e-16},
+  {"pair": "cylinder-box", "step_deg": 0.1, "cold": 11.4058, "direction": 8.7189, "simplex": 5.9325, "largest_disagreement": 1.439e-10},
+  {"pair": "cylinder-box", "step_deg": 1.0, "cold": 11.4251, "direction": 10.3452, "simplex": 8.1780, "largest_disagreement": 1.435e-10},
+  {"pair": "cylinder-box", "step_deg": 5.0, "cold": 11.3847, "direction": 11.4060, "simplex": 9.8160, "largest_disagreement": 1.410e-10},
+  {"pair": "cylinder-box", "step_deg": 20.0, "cold": 11.4199, "direction": 12.3130, "simplex": 11.4664, "largest_disagreement": 1.317e-10}
+ ],
+ "broad": [
+  {"scene": "scattered", "boxes": 100, "pairs": 30, "same_pairs": true, "brute": 4950, "sweep": 959, "tree": 637, "depth": 8},
+  {"scene": "scattered", "boxes": 300, "pairs": 113, "same_pairs": true, "brute": 44850, "sweep": 6291, "tree": 2525, "depth": 10},
+  {"scene": "scattered", "boxes": 1000, "pairs": 374, "same_pairs": true, "brute": 499500, "sweep": 46924, "tree": 9579, "depth": 11},
+  {"scene": "scattered", "boxes": 3000, "pairs": 1186, "same_pairs": true, "brute": 4498500, "sweep": 293027, "tree": 33457, "depth": 13},
+  {"scene": "scattered", "boxes": 10000, "pairs": 4135, "same_pairs": true, "brute": 49995000, "sweep": 2183469, "tree": 120923, "depth": 15},
+  {"scene": "scattered", "boxes": 30000, "pairs": 12594, "same_pairs": true, "brute": 449985000, "sweep": 13666669, "tree": 387741, "depth": 16},
+  {"scene": "slab", "boxes": 100, "pairs": 41, "same_pairs": true, "brute": 4950, "sweep": 2393, "tree": 579, "depth": 8},
+  {"scene": "slab", "boxes": 300, "pairs": 109, "same_pairs": true, "brute": 44850, "sweep": 22165, "tree": 1747, "depth": 10},
+  {"scene": "slab", "boxes": 1000, "pairs": 376, "same_pairs": true, "brute": 499500, "sweep": 248845, "tree": 6609, "depth": 11},
+  {"scene": "slab", "boxes": 3000, "pairs": 1082, "same_pairs": true, "brute": 4498500, "sweep": 2261891, "tree": 21053, "depth": 13},
+  {"scene": "slab", "boxes": 10000, "pairs": 3602, "same_pairs": true, "brute": 49995000, "sweep": 25200246, "tree": 69611, "depth": 15},
+  {"scene": "slab", "boxes": 30000, "pairs": 10955, "same_pairs": true, "brute": 449985000, "sweep": 227070649, "tree": 213773, "depth": 16}
+ ],
+ "refit": [
+  {"rounds": 0, "pairs": 4184, "same_pairs": true, "refitted": 124989, "rebuilt": 124989},
+  {"rounds": 1, "pairs": 4184, "same_pairs": true, "refitted": 133441, "rebuilt": 123867},
+  {"rounds": 2, "pairs": 4196, "same_pairs": true, "refitted": 142329, "rebuilt": 123467},
+  {"rounds": 4, "pairs": 4012, "same_pairs": true, "refitted": 157265, "rebuilt": 125941},
+  {"rounds": 8, "pairs": 3897, "same_pairs": true, "refitted": 187979, "rebuilt": 125039},
+  {"rounds": 16, "pairs": 3944, "same_pairs": true, "refitted": 245171, "rebuilt": 123637},
+  {"rounds": 32, "pairs": 3747, "same_pairs": true, "refitted": 374101, "rebuilt": 123209},
+  {"rounds": 64, "pairs": 3594, "same_pairs": true, "refitted": 641795, "rebuilt": 124757}
+ ]
+}

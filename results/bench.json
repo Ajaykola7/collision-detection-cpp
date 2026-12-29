@@ -1,0 +1,29 @@
+{
+ "narrow_ns_per_query": {
+  "sphere-sphere": {"apart": 62.5, "overlapping": 62.3, "yes_or_no": 44.6, "smooth_apart": 89.4, "smooth_overlapping": 21786.9},
+  "capsule-capsule": {"apart": 183.6, "overlapping": 189.8, "yes_or_no": 166.8, "smooth_apart": 2146.1, "smooth_overlapping": 5727.3},
+  "sphere-box": {"apart": 201.6, "overlapping": 355.7, "yes_or_no": 204.1, "smooth_apart": 0.0, "smooth_overlapping": 0.0},
+  "box-box": {"apart": 449.6, "overlapping": 1721.4, "yes_or_no": 376.6, "smooth_apart": 0.0, "smooth_overlapping": 0.0},
+  "sphere-cylinder": {"apart": 166.2, "overlapping": 1705.5, "yes_or_no": 162.1, "smooth_apart": 0.0, "smooth_overlapping": 0.0},
+  "hull-hull": {"apart": 477.5, "overlapping": 1661.9, "yes_or_no": 381.6, "smooth_apart": 0.0, "smooth_overlapping": 0.0}
+ },
+ "warm_ns_per_query": [
+  {"pair": "lump-lump", "step_deg": 0.1, "cold": 490.8, "simplex": 180.6},
+  {"pair": "lump-lump", "step_deg": 1.0, "cold": 504.1, "simplex": 223.9},
+  {"pair": "lump-lump", "step_deg": 5.0, "cold": 509.9, "simplex": 396.0}
+ ],
+ "broad_microseconds": [
+  {"scene": "scattered", "boxes": 100, "brute": 7.2, "sweep": 2.6, "tree_build": 7.2, "tree_pairs": 2.3, "tree_refit": 0.3},
+  {"scene": "scattered", "boxes": 300, "brute": 140.7, "sweep": 14.7, "tree_build": 25.8, "tree_pairs": 8.7, "tree_refit": 0.9},
+  {"scene": "scattered", "boxes": 1000, "brute": 2147.7, "sweep": 211.0, "tree_build": 108.5, "tree_pairs": 34.0, "tree_refit": 3.9},
+  {"scene": "scattered", "boxes": 3000, "brute": 18978.4, "sweep": 1767.6, "tree_build": 499.1, "tree_pairs": 176.0, "tree_refit": 13.2},
+  {"scene": "scattered", "boxes": 10000, "brute": 206788.6, "sweep": 10893.8, "tree_build": 2557.4, "tree_pairs": 1150.1, "tree_refit": 45.4},
+  {"scene": "scattered", "boxes": 30000, "brute": 1787993.0, "sweep": 58146.7, "tree_build": 9175.3, "tree_pairs": 3755.5, "tree_refit": 137.9},
+  {"scene": "slab", "boxes": 100, "brute": 10.3, "sweep": 4.7, "tree_build": 7.9, "tree_pairs": 2.3, "tree_refit": 0.3},
+  {"scene": "slab", "boxes": 300, "brute": 197.7, "sweep": 59.8, "tree_build": 24.0, "tree_pairs": 6.3, "tree_refit": 0.9},
+  {"scene": "slab", "boxes": 1000, "brute": 3840.9, "sweep": 1031.6, "tree_build": 100.2, "tree_pairs": 23.3, "tree_refit": 3.9},
+  {"scene": "slab", "boxes": 3000, "brute": 33970.3, "sweep": 8659.0, "tree_build": 515.5, "tree_pairs": 92.8, "tree_refit": 13.2},
+  {"scene": "slab", "boxes": 10000, "brute": 357108.0, "sweep": 107520.7, "tree_build": 2503.2, "tree_pairs": 594.6, "tree_refit": 45.7},
+  {"scene": "slab", "boxes": 30000, "brute": 3104807.4, "sweep": 1046948.9, "tree_build": 9076.3, "tree_pairs": 1982.2, "tree_refit": 139.6}
+ ]
+}
